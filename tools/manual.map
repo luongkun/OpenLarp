@@ -1,0 +1,8 @@
+# ---------------------------------------------------------------- packages
+p com/larp/obf/q240a4660874b1b31/q10394e4a3e75be25/q72c797094c618004/q60fa02d054d41a68 com/larpclient/mixin/fakespawner/sodium
+p com/larp/obf/q240a4660874b1b31/q10394e4a3e75be25 com/larpclient/mixin/fakespawner
+p com/larp/obf/q240a4660874b1b31/qd011e4617e5613bc/qc26c7a5698583805 com/larpclient/mixin/render/terrain
+p com/larp/obf/q240a4660874b1b31/qd011e4617e5613bc/qaababca405fa7e9a com/larpclient/mixin/render/camera
+p com/larp/obf/q240a4660874b1b31/qd011e4617e5613bc/qf250714c26c9596d com/larpclient/mixin/render/model
+p com/larp/obf/q240a4660874b1b31 com/larpclient/mixin
+p com/larp/obf com/larpclient/protection

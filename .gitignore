@@ -1,0 +1,35 @@
+# --- Gradle / Loom ---
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- Run directory: dev client instances, logs, world saves ---
+run/
+logs/
+crash-reports/
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+*.ipr
+*.iws
+
+# --- Java ---
+*.class
+hs_err_pid*
+replay_pid*
+
+# --- Loom / remap caches ---
+.loom-cache/
+remappedSrc/
+
+# --- OS ---
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# --- Local scratch ---
+*.log
+*.tmp

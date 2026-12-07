@@ -1,0 +1,114 @@
+# ---------------------------------------------------------------- logging
+m com/larpclient/ClientLog GAsVoid * info
+m com/larpclient/ClientLog XAsVoid * debug
+m com/larpclient/ClientLog oAsVoid * warn
+m com/larpclient/ClientLog lAsVoid * error
+m com/larpclient/ClientLog hAsVoid * errorOnce
+f com/larpclient/ClientLog z LOGGER
+f com/larpclient/ClientLog H REPORTED_ERRORS
+m com/larpclient/ChatMessages RAsVoid * show
+
+# ---------------------------------------------------------------- module base / automation base
+m com/larpclient/nd QAsBooleanSetting * bool
+m com/larpclient/nd HAsNumberSetting * number
+m com/larpclient/nd fAsBoolean * canAct
+m com/larpclient/nd SAsVoid * setState
+f com/larpclient/nd y state
+m com/larpclient/BlockPlacementController$Type_k KAsNumberSetting * number
+m com/larpclient/BlockPlacementController$Type_k UAsBooleanSetting * bool
+m com/larpclient/BlockPlacementController$Type_k KAsVoid * setState
+m com/larpclient/BlockPlacementController$Type_k WAsVoid * setPlacing
+
+# ---------------------------------------------------------------- settings
+m com/larpclient/module/ModeSetting pAsBoolean * is
+m com/larpclient/module/ModeSetting oAsVoid * setVisibleModes
+m com/larpclient/module/ModeSetting pAsVoid * next
+m com/larpclient/module/ModeSetting YAsVoid * previous
+m com/larpclient/module/ModeSetting EAsList * searchTerms
+m com/larpclient/module/NumberSetting vAsVoid * setNormalizedValue
+m com/larpclient/module/KeybindSetting lAsVoid * bind
+m com/larpclient/module/TextSetting oAsString * sanitize
+m com/larpclient/module/TextSetting NAsString * getText
+m com/larpclient/module/TextSetting dAsVoid * setText
+
+# ---------------------------------------------------------------- rotation
+f com/larpclient/module/RotationAngles n yaw
+f com/larpclient/module/RotationAngles m pitch
+m com/larpclient/module/RotationAngles mAsL6 * copy
+m com/larpclient/module/RotationAngles mAsFloat * distanceTo
+m com/larpclient/module/RotationAngles rAsVec3d * toVector
+m com/larpclient/module/lk MAsVec3d * directionOf
+m com/larpclient/module/lk XAsL6 * anglesTo
+m com/larpclient/module/lk tAsFloat * wrapDelta
+m com/larpclient/dq QAsFloatArray * anglesBetween
+m com/larpclient/dq RAsVoid * request
+m com/larpclient/dq yAsVoid * apply
+m com/larpclient/dq gAsVoid * applyClamped
+m com/larpclient/dq CAsBoolean * isOwnedBy
+m com/larpclient/dq YAsBoolean * isActive
+m com/larpclient/dq vAsBoolean * canTakeOver
+m com/larpclient/dq bAsVoid * tick
+m com/larpclient/dq aAsVoid * release
+m com/larpclient/dq kAsFloatArray * step
+f com/larpclient/dq f owner
+f com/larpclient/dq y ownerModule
+f com/larpclient/dq t targetYaw
+f com/larpclient/dq F targetPitch
+
+# ---------------------------------------------------------------- keys
+m com/larpclient/KeybindNames KAsBoolean * isMouseBinding
+m com/larpclient/KeybindNames jAsBoolean * isKeyboardBinding
+m com/larpclient/KeybindNames hAsBoolean * isBound
+m com/larpclient/KeybindNames ZAsInt * fromMouseButton
+m com/larpclient/KeybindNames hAsInt * toMouseButton
+m com/larpclient/KeybindNames RAsBoolean * isExtraMouseButton
+m com/larpclient/KeybindNames sAsBoolean * isPressed
+m com/larpclient/KeybindNames pAsString * mouseName
+m com/larpclient/KeybindNames eAsString * nameOf
+
+# ---------------------------------------------------------------- auth / session (stubs folded)
+m com/larpclient/AuthorizationState ZAsBoolean * isAuthorized
+m com/larpclient/AuthorizationState uAsVoid * update
+m com/larpclient/AuthorizationState rAsOc_Type_l * current
+m com/larpclient/SessionManager HAsBoolean * isAuthorized
+m com/larpclient/SessionManager HAsVoid * start
+m com/larpclient/SessionManager TAsVoid * shutdown
+m com/larpclient/SessionManager TAsCompletableFuture * activate
+m com/larpclient/SessionManager sAsXe * requestContext
+m com/larpclient/l5 MAsString * hardwareId
+
+# ---------------------------------------------------------------- manager / entrypoint
+m com/larpclient/module/ModuleManager aAsVoid * init
+m com/larpclient/module/ModuleManager HAsVoid * registerModules
+m com/larpclient/module/ModuleManager hAsVoid * register
+m com/larpclient/module/ModuleManager OAsVoid * enforceAuthorization
+m com/larpclient/module/ModuleManager rAsVoid * refresh
+m com/larpclient/module/ModuleManager NAsList * getModules
+m com/larpclient/module/ModuleManager ZAsList * getModulesInCategory
+m com/larpclient/module/ModuleManager FAsList * getEnabledModules
+m com/larpclient/module/ModuleManager TAsModule * getModule
+m com/larpclient/module/ModuleManager EAsModule * get
+f com/larpclient/LarpClient I MOD_ID
+f com/larpclient/LarpClient C VERSION
+f com/larpclient/LarpClient L LOGGER
+f com/larpclient/LarpClient j KEY_CATEGORY
+f com/larpclient/LarpClient b EDITOR_KEY_CATEGORY
+m com/larpclient/LarpClient CAsLarpClient * getInstance
+m com/larpclient/LarpClient mAsF * getModuleManager
+m com/larpclient/LarpClient fAsBo * getProfileManager
+
+# ---------------------------------------------------------------- interaction coordination
+m com/larpclient/b_ UAsVoid * submit
+m com/larpclient/b_ tAsBoolean * mayAct
+m com/larpclient/b_ KAsVoid * cancel
+m com/larpclient/b_ wAsVoid * tick
+m com/larpclient/b_ aAsVoid * process
+m com/larpclient/b_ AAsVoid * reset
+m com/larpclient/b_ fAsBoolean * isInteractionAllowed
+m com/larpclient/b_ nAsBoolean * isTurnOf
+m com/larpclient/BlockPlacementController WAsVoid * cancel
+m com/larpclient/BlockPlacementController jAsBoolean * isPlaceable
+m com/larpclient/BlockPlacementController sAsBoolean * place
+m com/larpclient/BlockPlacementController wAsVoid * tick
+m com/larpclient/BlockPlacementController dAsVoid * reset
+
